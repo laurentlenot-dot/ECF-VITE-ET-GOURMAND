@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Vite & Gourmand</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/Assets/Scripts/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- HEADER / NAVBAR BOOTSTRAP -->
+  <header class="bg-white border-bottom">
+    <nav class="navbar navbar-expand-md py-3">
+      <div class="container">
+        <a href="index.html" class="navbar-brand d-flex align-items-center gap-2 fw-bold fs-6">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#205953" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+          </svg>
+          <span>Vite &amp; Gourmand</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-md-center gap-md-3 mt-3 mt-md-0">
+            <li class="nav-item"><a class="nav-link text-secondary small" href="index.html#menus">Menus</a></li>
+            <li class="nav-item"><a class="nav-link text-secondary small" href="#">Agenda</a></li>
+            <li class="nav-item"><a class="nav-link text-secondary small" href="#">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link active-brand small" href="contact.html">Contact</a></li>
+            <li class="nav-item mt-2 mt-md-0">
+              <a href="#" class="btn btn-outline-brand px-3 py-1">Se connecter</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-grow-1 py-4 pb-5">
+    <div class="container">
+      <!-- Fil d'Ariane Bootstrap -->
+      <nav aria-label="breadcrumb" class="mb-3">
+        <ol class="breadcrumb small">
+          <li class="breadcrumb-item"><a href="index.html" class="text-secondary text-decoration-none">Accueil</a></li>
+          <li class="breadcrumb-item active text-secondary" aria-current="page">Contact</li>
+        </ol>
+      </nav>
+
+      <div class="row g-5 align-items-start">
+        <!-- Colonne Formulaire -->
+        <div class="col-lg-8">
+          <h1 class="h3 fw-bold mb-2">Contactez-nous</h1>
+          <p class="text-secondary small mb-4">Une question, un projet ou un besoin particulier ? Écrivez-nous !</p>
+
+          <form action="#" method="POST">
+            <div class="mb-3">
+              <label for="nom" class="form-label small fw-medium">Nom</label>
+              <input type="text" id="nom" name="nom" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label small fw-medium">Email</label>
+              <input type="email" id="email" name="email" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="objet" class="form-label small fw-medium">Objet</label>
+              <input type="text" id="objet" name="objet" class="form-control" required>
+            </div>
+
+            <div class="mb-4">
+              <label for="message" class="form-label small fw-medium">Message</label>
+              <textarea id="message" name="message" rows="4" class="form-control" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-brand w-100 py-2">Envoyer</button>
+          </form>
+        </div>
+
+        <!-- Colonne Informations pratiques -->
+        <aside class="col-lg-4">
+          <div class="card border-0 shadow-sm rounded-3 p-4">
+            <p class="text-secondary mb-1" style="font-size: 0.78rem;">Nos coordonnées</p>
+            <h2 class="h6 fw-bold text-brand mb-4">Informations pratiques</h2>
+
+            <div class="d-flex gap-3 mb-3 small">
+              <svg class="text-brand flex-shrink-0 mt-1" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong class="d-block">Adresse</strong>
+                <span class="text-secondary">18 rue du menu, 33 000 Bordeaux</span>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3 mb-3 small">
+              <svg class="text-brand flex-shrink-0 mt-1" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <strong class="d-block">Horaires d'ouverture</strong>
+                <span class="text-secondary">Lundi - Dimanche : 11h-23h<br>25 décembre : Fermé</span>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3 mb-3 small">
+              <svg class="text-brand flex-shrink-0 mt-1" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <div>
+                <strong class="d-block">Email</strong>
+                <span class="text-secondary">contact@viteetgourmand.fr</span>
+              </div>
+            </div>
+
+            <div class="d-flex gap-3 mb-4 small">
+              <svg class="text-brand flex-shrink-0 mt-1" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <strong class="d-block">Téléphone</strong>
+                <span class="text-secondary">01 23 45 67 89</span>
+              </div>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=600&q=80" alt="Table conviviale" class="img-fluid rounded-2 w-100 info-sidebar-img">
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand text-white py-5 small">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <h3 class="h6 fw-bold mb-1">Vite &amp; Gourmand</h3>
+          <p class="text-white-50 mb-4">Partager des moments uniques</p>
+          <p class="text-white-50 mb-0" style="font-size: 0.75rem;">© 2026 Tous droits réservés</p>
+        </div>
+
+        <div class="col-md-4">
+          <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+            <li><a href="contact.html" class="text-white text-decoration-none opacity-75">Contact</a></li>
+            <li><a href="#" class="text-white text-decoration-none opacity-75">Mentions légales</a></li>
+            <li><a href="#" class="text-white text-decoration-none opacity-75">CGV</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3 text-md-end">
+          <p class="mb-2">Suivez-nous</p>
+          <div class="d-inline-flex gap-3">
+            <a href="#" class="text-white opacity-75" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="text-white opacity-75" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="text-white opacity-75" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33zM9.75 15.02V8.48L15.5 11.75l-5.75 3.27z"/></svg>
+            </a>
+            <a href="#" class="text-white opacity-75" aria-label="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
